@@ -1,0 +1,5 @@
+Timestamp UTC,Model Name,Warmup Iterations,Iterations,Average Latency (ms),Throughput (req/s)
+2026-12-09T18:05:19.941992+00:00,resnet50_onnx,3,50,49.83,16.68
+2026-12-09T18:05:24.368198+00:00,resnet50_notonnx,3,50,72.52,12.00
+2026-12-09T18:05:29.224639+00:00,yolo_onnx,3,50,66.36,10.92
+2026-12-09T18:05:39.967267+00:00,yolo_notonnx,3,50,172.63,4.93
